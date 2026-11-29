@@ -1,0 +1,181 @@
+{
+  "scenes": [
+    {
+      "id": "0118",
+      "pairId": "IMG_3777_IMG_4124",
+      "title": "Small details, restored",
+      "category": "Nature",
+      "width": 593,
+      "height": 429,
+      "images": {
+        "baseline": "assets/0118/baseline.webp",
+        "raw": "assets/0118/raw.webp",
+        "filteredRaw": "assets/0118/filtered-raw.webp",
+        "calibrated": "assets/0118/calibrated.webp",
+        "filteredCalibrated": "assets/0118/filtered-calibrated.webp",
+        "aligned": "assets/0118/aligned-filtered.webp",
+        "reference": "assets/0118/reference.webp",
+        "overlay": "assets/0118/alignment-overlay.webp",
+        "reconstruction": "assets/0118/reconstruction.webp"
+      },
+      "channels": [
+        "assets/0118/channel-red.webp",
+        "assets/0118/channel-green.webp",
+        "assets/0118/channel-blue.webp",
+        "assets/0118/channel-filtered.webp"
+      ],
+      "psnr": 26.670815551682306,
+      "ssim": 0.8930783867835999,
+      "inputPsnr": 17.200073587272318,
+      "baselinePsnr": 19.83881448304402,
+      "files": {
+        "rgb": "IMG_3777.CR3",
+        "filtered": "IMG_4124.CR3"
+      }
+    },
+    {
+      "id": "0132",
+      "pairId": "IMG_3791_IMG_4138",
+      "title": "Structure through the blur",
+      "category": "Architecture",
+      "width": 602,
+      "height": 390,
+      "images": {
+        "baseline": "assets/0132/baseline.webp",
+        "raw": "assets/0132/raw.webp",
+        "filteredRaw": "assets/0132/filtered-raw.webp",
+        "calibrated": "assets/0132/calibrated.webp",
+        "filteredCalibrated": "assets/0132/filtered-calibrated.webp",
+        "aligned": "assets/0132/aligned-filtered.webp",
+        "reference": "assets/0132/reference.webp",
+        "overlay": "assets/0132/alignment-overlay.webp",
+        "reconstruction": "assets/0132/reconstruction.webp"
+      },
+      "channels": [
+        "assets/0132/channel-red.webp",
+        "assets/0132/channel-green.webp",
+        "assets/0132/channel-blue.webp",
+        "assets/0132/channel-filtered.webp"
+      ],
+      "psnr": 22.39783374130798,
+      "ssim": 0.5289531350135803,
+      "inputPsnr": 16.865768923662493,
+      "baselinePsnr": 17.863803047839205,
+      "files": {
+        "rgb": "IMG_3791.CR3",
+        "filtered": "IMG_4138.CR3"
+      }
+    },
+    {
+      "id": "0154",
+      "pairId": "IMG_3818_IMG_4160",
+      "title": "Edges against the sky",
+      "category": "Geometry",
+      "width": 590,
+      "height": 391,
+      "images": {
+        "baseline": "assets/0154/baseline.webp",
+        "raw": "assets/0154/raw.webp",
+        "filteredRaw": "assets/0154/filtered-raw.webp",
+        "calibrated": "assets/0154/calibrated.webp",
+        "filteredCalibrated": "assets/0154/filtered-calibrated.webp",
+        "aligned": "assets/0154/aligned-filtered.webp",
+        "reference": "assets/0154/reference.webp",
+        "overlay": "assets/0154/alignment-overlay.webp",
+        "reconstruction": "assets/0154/reconstruction.webp"
+      },
+      "channels": [
+        "assets/0154/channel-red.webp",
+        "assets/0154/channel-green.webp",
+        "assets/0154/channel-blue.webp",
+        "assets/0154/channel-filtered.webp"
+      ],
+      "psnr": 23.287424044081085,
+      "ssim": 0.8160333037376404,
+      "inputPsnr": 17.996571709584664,
+      "baselinePsnr": 18.43192752671895,
+      "files": {
+        "rgb": "IMG_3818.CR3",
+        "filtered": "IMG_4160.CR3"
+      }
+    },
+    {
+      "id": "0121",
+      "pairId": "IMG_3780_IMG_4127",
+      "title": "Feathers in focus",
+      "category": "Wildlife",
+      "width": 592,
+      "height": 387,
+      "images": {
+        "baseline": "assets/0121/baseline.webp",
+        "raw": "assets/0121/raw.webp",
+        "filteredRaw": "assets/0121/filtered-raw.webp",
+        "calibrated": "assets/0121/calibrated.webp",
+        "filteredCalibrated": "assets/0121/filtered-calibrated.webp",
+        "aligned": "assets/0121/aligned-filtered.webp",
+        "reference": "assets/0121/reference.webp",
+        "overlay": "assets/0121/alignment-overlay.webp",
+        "reconstruction": "assets/0121/reconstruction.webp"
+      },
+      "channels": [
+        "assets/0121/channel-red.webp",
+        "assets/0121/channel-green.webp",
+        "assets/0121/channel-blue.webp",
+        "assets/0121/channel-filtered.webp"
+      ],
+      "psnr": 25.586644843154506,
+      "ssim": 0.9136340022087097,
+      "inputPsnr": 16.897364138467342,
+      "baselinePsnr": 21.515902519555212,
+      "files": {
+        "rgb": "IMG_3780.CR3",
+        "filtered": "IMG_4127.CR3"
+      }
+    },
+    {
+      "id": "0301",
+      "pairId": "IMG_3983_IMG_4328",
+      "title": "Color at the horizon",
+      "category": "Sunset",
+      "width": 591,
+      "height": 394,
+      "images": {
+        "baseline": "assets/0301/baseline.webp",
+        "raw": "assets/0301/raw.webp",
+        "filteredRaw": "assets/0301/filtered-raw.webp",
+        "calibrated": "assets/0301/calibrated.webp",
+        "filteredCalibrated": "assets/0301/filtered-calibrated.webp",
+        "aligned": "assets/0301/aligned-filtered.webp",
+        "reference": "assets/0301/reference.webp",
+        "overlay": "assets/0301/alignment-overlay.webp",
+        "reconstruction": "assets/0301/reconstruction.webp"
+      },
+      "channels": [
+        "assets/0301/channel-red.webp",
+        "assets/0301/channel-green.webp",
+        "assets/0301/channel-blue.webp",
+        "assets/0301/channel-filtered.webp"
+      ],
+      "psnr": 27.80570548249317,
+      "ssim": 0.9390965700149536,
+      "inputPsnr": 20.12023609076938,
+      "baselinePsnr": 20.818094834059654,
+      "files": {
+        "rgb": "IMG_3983.CR3",
+        "filtered": "IMG_4328.CR3"
+      }
+    }
+  ],
+  "model": {
+    "name": "RGB + filtered NAFNet",
+    "batch": 8,
+    "crop": 128,
+    "steps": 50000,
+    "selectedStep": 42000,
+    "parameters": 17112195,
+    "psnr": 23.205377063586997,
+    "ssim": 0.7649127205212911,
+    "testScenes": 45
+  },
+  "note": "Recorded outputs on held-out scenes. Animation explains saved processing stages; it does not perform live inference. Reference images were used for offline registration and evaluation, never as neural-network inputs. All views use the same scene-specific crop. RAW previews use a fixed6000-count scale; channel/registration colors are explanatory visualizations."
+}
