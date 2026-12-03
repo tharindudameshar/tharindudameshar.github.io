@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
+<title id="title">Concept of membrane release from the assembled mold</title><desc id="desc">A transparent polymer membrane is lifted from a mold assembled from hexagonal silicon segments. The membrane retains the replicated pattern.</desc>
+<defs><linearGradient id="film" x2="1" y2="1"><stop stop-color="#59c8e5" stop-opacity=".8"/><stop offset=".5" stop-color="#8d96e0" stop-opacity=".6"/><stop offset="1" stop-color="#c8a7ec" stop-opacity=".85"/></linearGradient><linearGradient id="edge" x2="0" y2="1"><stop stop-color="#657788"/><stop offset="1" stop-color="#263c4d"/></linearGradient><pattern id="hex" width="80" height="138.56" patternUnits="userSpaceOnUse"><rect width="80" height="138.56" fill="#576c7d"/><path d="M40 0 80 23.1V69.28L40 92.38 0 69.28V23.1ZM0 69.28-40 92.38v46.18L0 161.66l40-23.1V92.38ZM80 69.28 120 92.38v46.18L80 161.66l-40-23.1V92.38Z" fill="none" stroke="#b8cbd8" stroke-width="1.6"/></pattern><marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0 0 6 3 0 6" fill="none" stroke="#087ca6" stroke-width="1.6"/></marker></defs>
+<rect width="760" height="520" fill="#f7f9fc"/>
+<g font-family="Arial,sans-serif" fill="#172c3d"><text x="35" y="45" font-size="17" fill="#0369a1" letter-spacing="1.5" font-weight="700">MEMBRANE RELEASE / CONCEPT</text>
+<path d="M100 333v26c0 59 121 107 270 107s270-48 270-107v-26" fill="url(#edge)"/>
+<ellipse cx="370" cy="333" rx="270" ry="107" fill="url(#hex)" stroke="#889fb1" stroke-width="2"/>
+<path d="M100 333C105 265 160 157 272 151C398 144 532 204 640 333C620 390 495 433 370 436C237 436 115 390 100 333Z" fill="url(#film)" stroke="#53a8cf" stroke-width="2"/>
+<g fill="none" stroke="#d4f3ff" opacity=".65" stroke-width="1.5"><path d="M143 279C263 208 465 230 594 325M165 236C280 181 450 207 559 285M209 184C327 170 433 194 517 242M177 347C282 296 469 319 576 367M229 396C345 357 453 370 514 399"/><path d="M207 193C188 269 221 351 280 422M302 151C275 235 313 349 366 436M403 176C375 242 411 355 451 428M499 229C481 285 501 359 533 406"/></g>
+<path d="M329 198V98" fill="none" stroke="#087ca6" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="350" y="111" font-size="19" font-weight="600">Lift and separate</text><text x="350" y="137" font-size="16" fill="#536777">Cured polymer membrane</text>
+<path d="M102 405 50 421" fill="none" stroke="#536777"/><text x="35" y="486" font-size="17">Assembled silicon mold</text><text x="482" y="487" font-size="14" fill="#536777">Schematic · not to scale</text>
+</g></svg>

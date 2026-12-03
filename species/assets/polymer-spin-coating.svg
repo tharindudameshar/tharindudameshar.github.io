@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 490" role="img" aria-labelledby="title desc">
+<title id="title">Polymer dispensing and spin coating on the assembled mold</title><desc id="desc">A pipette deposits polymer onto a mold assembled from hexagonal silicon segments. Rotation then spreads the polymer into a coating before curing.</desc>
+<defs>
+<linearGradient id="edge" x2="0" y2="1"><stop stop-color="#687887"/><stop offset="1" stop-color="#263744"/></linearGradient>
+<linearGradient id="liquid" x2="1" y2="1"><stop stop-color="#63c5e5" stop-opacity=".8"/><stop offset=".5" stop-color="#9e9de3" stop-opacity=".7"/><stop offset="1" stop-color="#4e9ccc" stop-opacity=".85"/></linearGradient>
+<pattern id="hex" width="90" height="156" patternUnits="userSpaceOnUse"><path d="M45 0 90 26 90 78 45 104 0 78 0 26Z M90 78 135 104 135 156 90 182 45 156 45 104Z" fill="#586777" stroke="#b5c4cf" stroke-width="2"/></pattern>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 6 3 0 6" fill="none" stroke="#087ca6" stroke-width="1.7"/></marker>
+<clipPath id="mold"><ellipse cx="0" cy="0" rx="190" ry="79"/></clipPath>
+<g id="base"><path d="M-190 0v24c0 44 85 79 190 79S190 68 190 24V0" fill="url(#edge)"/><ellipse rx="190" ry="79" fill="url(#hex)" stroke="#98aab9" stroke-width="2"/><g clip-path="url(#mold)" fill="none" stroke="#c5d1da" opacity=".23"><ellipse rx="165" ry="67"/><ellipse rx="132" ry="53"/><ellipse rx="99" ry="39"/><ellipse rx="66" ry="26"/></g></g>
+</defs>
+<rect width="1000" height="490" fill="#f7f9fc"/>
+<g font-family="Arial, sans-serif" fill="#172c3d">
+<rect x="18" y="18" width="464" height="454" rx="18" fill="white" stroke="#dce4eb"/>
+<rect x="518" y="18" width="464" height="454" rx="18" fill="white" stroke="#dce4eb"/>
+<text x="45" y="60" font-size="15" fill="#0369a1" font-weight="700" letter-spacing="1.5">01 / ADD POLYMER</text>
+<text x="545" y="60" font-size="15" fill="#0369a1" font-weight="700" letter-spacing="1.5">02 / SPIN COAT</text>
+<g transform="translate(250 280)"><use href="#base"/><ellipse rx="53" ry="21" fill="url(#liquid)" stroke="#50b3d7"/><ellipse cx="-12" cy="-5" rx="19" ry="4" fill="white" opacity=".45"/></g>
+<g transform="translate(279 84) rotate(20)"><path d="M-13 0h26v75l-9 40h-8l-9-40Z" fill="#d8e6ef" stroke="#71899a" stroke-width="2"/><path d="M-9 30h18v44l-7 31h-4l-7-31Z" fill="#62c1df"/><rect x="-18" y="-6" width="36" height="18" rx="5" fill="#284f69"/></g>
+<path d="M250 217c-3 8-10 15-10 20a10 10 0 0 0 20 0c0-5-7-12-10-20Z" fill="#53bddd"/>
+<path d="M348 163h-32l-20 20" fill="none" stroke="#6c8596"/><text x="354" y="167" font-size="16">Polymer</text>
+<g transform="translate(750 280)"><use href="#base"/><ellipse rx="186" ry="76" fill="url(#liquid)"/><path d="M-145-10C-90-55 90-55 145-10M-150 17C-75 65 75 65 150 17" fill="none" stroke="#e2f6fb" stroke-width="2" opacity=".6"/></g>
+<g fill="none" stroke="#087ca6" stroke-width="3" marker-end="url(#arrow)"><path d="M618 183C678 130 824 130 887 183"/><path d="M889 382C824 422 673 422 612 382"/><path d="M735 276l-85-15"/><path d="M767 276l85-15"/></g>
+<text x="750" y="115" text-anchor="middle" font-size="16" fill="#536777">Rotation spreads the polymer</text>
+<text x="250" y="421" text-anchor="middle" font-size="18" font-weight="600">Assembled hexagonal silicon mold</text>
+<text x="250" y="448" text-anchor="middle" font-size="15" fill="#536777">Dispense polymer onto the patterned surface</text>
+<text x="750" y="445" text-anchor="middle" font-size="16" fill="#536777">Coat the mold → cure → release the membrane</text>
+</g></svg>
